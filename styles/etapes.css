@@ -1,0 +1,44 @@
+body {
+  padding: 20px 0px;
+  overflow-y: scroll;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 0px 10px;
+  :target {
+    background-color: orange;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.4);
+    &:hover {
+      background-color: rgba(255, 165, 0, 0.3);
+    }
+  }
+}
+
+.card {
+  background-color: yellow;
+  padding: 25px;
+  border: 2px solid black;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.2);
+  transition: all 300ms ease-in-out;
+  user-select: none;
+  cursor: pointer;
+  &:hover {
+    background-color: rgba(255, 255, 0, 0.3);
+  }
+  & h3 {
+    font-size: small;
+  }
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: space-evenly;
+  width: 100%;
+}

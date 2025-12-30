@@ -1,190 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+
 <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="stylesheet" href="../styles/index.css" />
-    <style>
-        body {
-            padding: 20px 5px;
-            padding-bottom: 5rem;
-            overflow-y: scroll;
-        }
-
-        .separator-hz {
-            display: block;
-            width: 90%;
-            margin: 0 5%;
-            border-width: 1px;
-            border-color: rgba(94, 94, 94, 0.5);
-        }
-
-        .flex {
-            display: flex;
-            flex-direction: row;
-            align-items: baseline;
-            width: fit-content;
-        }
-    </style>
+    <link rel="stylesheet" href="../styles/etapes.css" />
 </head>
 
 <body>
-    <h1>Etapes</h1>
-    <!-- TODO: Make the steps into cards that show date & distance on hover -->
+    <section>
+        <h1>Etapes</h1>
+        <!-- TODO: onhover afficher le date & distance (?) -->
+        <br />
+        <div class="card-container">
+            <div id="1" class="card">
+                <h2>Étape 1</h2>
+                <div class="flex">
+                    <h3>Barcelone</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Barcelone</h3>
+                </div>
+            </div>
+
+            <div id="2" class="card">
+                <h2>Étape 2</h2>
+                <div class="flex">
+                    <h3>Tarragone</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Barcelone</h3>
+                </div>
+            </div>
+
+            <div id="3" class="card">
+                <h2>Étape 3</h2>
+                <div class="flex">
+                    <h3>Granollers</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Les Angles</h3>
+                </div>
+            </div>
+
+            <div id="4" class="card">
+                <h2>Étape 4</h2>
+                <div class="flex">
+                    <h3>Carvassonne</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Foix</h3>
+                </div>
+            </div>
+
+            <div id="5" class="card">
+                <h2>Étape 5</h2>
+                <div class="flex">
+                    <h3>Lannemezan</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Pau</h3>
+                </div>
+            </div>
+
+            <div id="6" class="card">
+                <h2>Étape 6</h2>
+                <div class="flex">
+                    <h3>Pau</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Gavarnie-Gèdre</h3>
+                </div>
+            </div>
+
+            <div id="7" class="card">
+                <h2>Étape 7</h2>
+                <div class="flex">
+                    <h3>Hagetmau</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Bordeaux</h3>
+                </div>
+            </div>
+
+            <div id="8" class="card">
+                <h2>Étape 8</h2>
+                <div class="flex">
+                    <h3>Périgueux</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Bergerac</h3>
+                </div>
+            </div>
+
+            <div id="9" class="card">
+                <h2>Étape 9</h2>
+                <div class="flex">
+                    <h3>Malemort</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Ussel</h3>
+                </div>
+            </div>
+
+            <!-- thing -->
+            <div class="card">
+                <h2>REPOS</h2>
+                <div class="flex">
+                    <h3>Cantal</h3>
+                </div>
+            </div>
+
+            <div id="10" class="card">
+                <h2>Étape 10</h2>
+                <div class="flex">
+                    <h3>Aurillac</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Le Lioran</h3>
+                </div>
+            </div>
+
+            <div id="11" class="card">
+                <h2>Étape 11</h2>
+                <div class="flex">
+                    <h3>Vichy</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Nevers</h3>
+                </div>
+            </div>
+
+            <div id="12" class="card">
+                <h2>Étape 12</h2>
+                <div class="flex">
+                    <h3>Circuit Nevers Magny-Cours</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Chalon-Sur-Saöne</h3>
+                </div>
+            </div>
+
+            <div id="13" class="card">
+                <h2>Étape 13</h2>
+                <div class="flex">
+                    <h3>Dole</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Belfort</h3>
+                </div>
+            </div>
+
+            <div id="14" class="card">
+                <h2>Étape 14</h2>
+                <div class="flex">
+                    <h3>Mulhouse</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Le Markstein Fellering</h3>
+                </div>
+            </div>
+
+            <div id="15" class="card">
+                <h2>Étape 15</h2>
+                <div class="flex">
+                    <h3>Champagnole</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Plateau De Solaison</h3>
+                </div>
+            </div>
+
+            <!-- thing -->
+            <div class="card">
+                <h2>REPOS</h2>
+                <div class="flex">
+                    <h3>Haute-Savoie</h3>
+                </div>
+            </div>
+
+            <div id="16" class="card">
+                <h2>Étape 16</h2>
+                <div class="flex">
+                    <h3>Evian-Les-Bains</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Thonon-Les-Bains</h3>
+                </div>
+            </div>
+
+            <div id="17" class="card">
+                <h2>Étape 17</h2>
+                <div class="flex">
+                    <h3>Chambery</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Voiron</h3>
+                </div>
+            </div>
+
+            <div id="18" class="card">
+                <h2>Étape 18</h2>
+                <div class="flex">
+                    <h3>Voiron</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Orcières-Merlette</h3>
+                </div>
+            </div>
+
+            <div id="19" class="card">
+                <h2>Étape 19</h2>
+                <div class="flex">
+                    <h3>Gap</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Alpe D'Huez</h3>
+                </div>
+            </div>
+
+            <div id="20" class="card">
+                <h2>Étape 20</h2>
+                <div class="flex">
+                    <h3>Le Bourg D'Oisans</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Alpe D'Heuz</h3>
+                </div>
+            </div>
+
+            <div id="21" class="card">
+                <h2>Étape 21</h2>
+                <div class="flex">
+                    <h3>Thoiry</h3>
+                    &nbsp;>&nbsp;
+                    <h3>Paris Champs-Elysées</h3>
+                </div>
+            </div>
+        </div>
+    </section>
     <br />
     <br />
-    <h2 id="1">Étape 1</h2>
-    <div class="flex">
-        <h3>Barcelone</h3>
-        &nbsp;>&nbsp;
-        <h3>Barcelone</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="2">Étape 2</h2>
-    <div class="flex">
-        <h3>Tarragone</h3>
-        &nbsp;>&nbsp;
-        <h3>Barcelone</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="3">Étape 3</h2>
-    <div class="flex">
-        <h3>Granollers</h3>
-        &nbsp;>&nbsp;
-        <h3>Les Angles</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="4">Étape 4</h2>
-    <div class="flex">
-        <h3>Carvassonne</h3>
-        &nbsp;>&nbsp;
-        <h3>Foix</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="5">Étape 5</h2>
-    <div class="flex">
-        <h3>Lannemezan</h3>
-        &nbsp;>&nbsp;
-        <h3>Pau</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="6">Étape 6</h2>
-    <div class="flex">
-        <h3>Pau</h3>
-        &nbsp;>&nbsp;
-        <h3>Gavarnie-Gèdre</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="7">Étape 7</h2>
-    <div class="flex">
-        <h3>Hagetmau</h3>
-        &nbsp;>&nbsp;
-        <h3>Bordeaux</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="8">Étape 8</h2>
-    <div class="flex">
-        <h3>Périgueux</h3>
-        &nbsp;>&nbsp;
-        <h3>Bergerac</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="9">Étape 9</h2>
-    <div class="flex">
-        <h3>Malemort</h3>
-        &nbsp;>&nbsp;
-        <h3>Ussel</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <!-- thing -->
-    <h2>REPOS</h2>
-    <div class="flex">
-        <h3>CANTAL</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="10">Étape 10</h2>
-    <div class="flex">
-        <h3>Aurillac</h3>
-        &nbsp;>&nbsp;
-        <h3>Le Lioran</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="11">Étape 11</h2>
-    <div class="flex">
-        <h3>Vichy</h3>
-        &nbsp;>&nbsp;
-        <h3>Nevers</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="12">Étape 12</h2>
-    <div class="flex">
-        <h3>Circuit Nevers Magny-Cours</h3>
-        &nbsp;>&nbsp;
-        <h3>Chalon-Sur-Saöne</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="13">Étape 13</h2>
-    <div class="flex">
-        <h3>Dole</h3>
-        &nbsp;>&nbsp;
-        <h3>Belfort</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="14">Étape 14</h2>
-    <div class="flex">
-        <h3>Mulhouse</h3>
-        &nbsp;>&nbsp;
-        <h3>Le Markstein Fellering</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="15">Étape 15</h2>
-    <div class="flex">
-        <h3>Champagnole</h3>
-        &nbsp;>&nbsp;
-        <h3>Plateau De Solaison</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <!-- thing -->
-    <h2>REPOS</h2>
-    <div class="flex">
-        <h3>Haute-Savoie</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="16">Étape 16</h2>
-    <div class="flex">
-        <h3>Evian-Les-Bains</h3>
-        &nbsp;>&nbsp;
-        <h3>Thonon-Les-Bains</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="17">Étape 17</h2>
-    <div class="flex">
-        <h3>Chambery</h3>
-        &nbsp;>&nbsp;
-        <h3>Voiron</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="18">Étape 18</h2>
-    <div class="flex">
-        <h3>Voiron</h3>
-        &nbsp;>&nbsp;
-        <h3>Orcières-Merlette</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="19">Étape 19</h2>
-    <div class="flex">
-        <h3>Gap</h3>
-        &nbsp;>&nbsp;
-        <h3>Alpe D'Huez</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="20">Étape 20</h2>
-    <div class="flex">
-        <h3>Le Bourg D'Oisans</h3>
-        &nbsp;>&nbsp;
-        <h3>Alpe D'Heuz</h3>
-    </div>
-    <span class="separator-hz"></span>
-    <h2 id="21">Étape 21</h2>
-    <div class="flex">
-        <h3>Thoiry</h3>
-        &nbsp;>&nbsp;
-        <h3>Paris Champs-Elysées</h3>
-    </div>
+    <iframe src="./footer.html" name="footer" frameborder="0"></iframe>
 </body>
+
+</html>

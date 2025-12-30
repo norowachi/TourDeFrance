@@ -6,10 +6,14 @@ body {
 }
 
 iframe {
+  display: block;
   width: 100dvw;
   height: 100dvh;
   overflow-y: scroll;
-
+  &[name="footer"] {
+    height: auto;
+    bottom: 0;
+  }
 }
 
 a {
@@ -18,29 +22,27 @@ a {
   transition: color 300ms linear ease-in-out;
 }
 
-a:hover {
-  color: red;
-}
-
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin: 0;
   position: sticky;
-}
-
-.navbar ul {
-  display: flex;
-  justify-content: space-evenly;
-  list-style-type: none;
-  width: 100%;
-}
-
-.navbar ul li {
-  align-items: center;
-  padding: 4px;
-  cursor: pointer;
+  & ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+    width: 100%;
+    & li {
+      align-items: center;
+      padding: 4px;
+      cursor: pointer;
+      & :hover {
+        color: orangered;
+        text-shadow: 0 0 1px black;
+      }
+    }
+  }
 }
 
 .separator-vt {
@@ -51,4 +53,8 @@ a:hover {
   border-top: 2px solid black;
   width: 100dvw;
   position: absolute;
+}
+
+.center {
+  text-align: center;
 }

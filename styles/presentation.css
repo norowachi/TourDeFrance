@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  overflow-y: scroll;
+}
+
+.image-map-container {
+  display: flex;
+  justify-content: center;
+  overflow: auto;
+}
+
+.article {
+  padding: 0px 10px;
+  padding-bottom: 1rem;
+  & h2 {
+    font-family: "Courier New", Courier, monospace;
+    font-weight: 700;
+    width: fit-content;
+    box-shadow: 10px 5px rgb(255, 255, 0);
+    border-radius: 5px;
+  }
+  & .bold {
+    font-weight: 900;
+  }
+}
+
+@keyframes animate-gradient {
+  from {
+    background-position: 0% 50%;
+  }
+
+  to {
+    background-position: 200% 50%;
+  }
+}
+
+.gradient {
+  animation: animate-gradient 30s ease-in-out infinite;
+  background: linear-gradient(
+    90deg,
+    #ffff0046,
+    #00ff0046,
+    #00ffff46,
+    #ffff0046
+  );
+  background-size: 200% 100%;
+}

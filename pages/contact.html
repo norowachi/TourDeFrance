@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="../styles/index.css" />
+    <link rel="stylesheet" href="../styles/contact.css" />
+</head>
+
+<body>
+    <section>
+        <form method="get">
+            <h2>Contactez-nous</h2>
+            <div>
+                <label for="nom">Nom: </label>
+                <input type="text" name="nom" id="nom" required title="Entrez votre nom ou nom de votre entreprise" />
+            </div>
+            <div>
+                <label for="prenom">Prénom: </label>
+                <input type="text" id="prenom" name="prenom" />
+            </div>
+            <div>
+                <label for="email">Email: </label>
+                <input type="email" id="email" name="email" required placeholder="mail@example.com" />
+            </div>
+            <div>
+                <label for="tel">Téléphone: </label>
+                <input type="tel" id="tel" name="tel" pattern="\+33(-|\s)?[0-9]((-|\s)?[0-9]){4}"
+                    placeholder="+33 1 23 45 67 89" title="+33 x xx xx xx xx" />
+            </div>
+            <label for="message">Message: </label>
+            <br />
+            <textarea id="message" name="message" required placeholder="Bonjour !"></textarea>
+            <br />
+            <div>
+                <input type="reset" value="Effacer" />
+                <input type="submit" value="Envoyer" />
+            </div>
+        </form>
+    </section>
+    <br />
+    <iframe src="./footer.html" name="footer" frameborder="0"></iframe>
+</body>
+
+</html>

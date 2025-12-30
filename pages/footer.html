@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="../styles/index.css" />
+    <style>
+        footer {
+            text-align: center;
+            align-items: center;
+            padding: 2px;
+            border-top: solid black 2px;
+            background-color: #f1f1f1;
+        }
+
+        a {
+            &:not([text]) {
+                color: blue;
+                text-decoration: underline;
+            }
+
+            &:hover {
+                color: darkblue;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- TODO: copyright disclaimer -->
+    <footer>
+        <p>© <a text target="_top" href="https://letour.fr">Tour de France</a>.</p>
+        <p>Propriété des images et des information de <a target="_top" href="https://aso.fr">l'ASO</a></p>
+    </footer>
+</body>
+
+</html>

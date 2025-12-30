@@ -1,0 +1,43 @@
+section {
+  display: flex;
+  justify-content: center;
+  height: calc(100dvh - 180px);
+}
+
+form {
+  zoom: 125%;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+form div:not(.exception) {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 0px;
+}
+
+input:active,
+input:focus {
+  outline-color: green;
+}
+
+input[type="submit"] {
+  border-color: green;
+  background-color: green;
+  color: beige;
+}
+
+input[type="reset"] {
+  border-color: red;
+  background-color: red;
+  color: beige;
+}
+
+textarea {
+  padding: 8px;
+  width: calc(100% - 19px);
+  min-height: 100px;
+  resize: vertical;
+}

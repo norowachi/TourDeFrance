@@ -1,47 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+
 <head>
-  <style>
-    body {
-      margin: 0px;
-      font-size: larger
-    }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    .article {
-      padding: 0px 10px;
-      padding-bottom: 5rem;
-    }
-
-    .article h2 {
-      font-family: "Courier New", Courier, monospace;
-      font-weight: 700;
-      width: fit-content;
-      box-shadow: 10px 5px rgb(255, 255, 0);
-      border-radius: 5px;
-    }
-
-    .article .bold {
-      font-weight: 900;
-    }
-
-    @keyframes animate-gradient {
-      from {
-        background-position: 0% 50%;
-      }
-      to {
-        background-position: 200% 50%;
-      }
-    }
-
-    .gradient {
-      animation: animate-gradient 30s ease-in-out infinite;
-      background: linear-gradient(90deg, #ffff0046, #00ff0046, #00ffff46, #ffff0046);
-      background-size: 200% 100%;
-    }
-  </style>
+  <link rel="stylesheet" href="../styles/index.css" />
+  <link rel="stylesheet" href="../styles/presentation.css" />
 </head>
 
 <body>
+  <h1 class="center">Tour de France 2026</h1>
+
   <!-- presentation image -->
-  <div style="display: flex; justify-content: center; overflow: auto">
+  <div class="image-map-container">
     <img src="../public/parcours.png" usemap="#image-map" />
 
     <map name="image-map">
@@ -91,10 +63,6 @@
   </div>
 
   <section class="article gradient">
-    <button style="position: absolute; right: 0;"
-      onclick="document.getElementsByClassName('gradient')[0].classList.remove('gradient')">
-      disable gradient
-    </button>
     <hr />
 
     <h2><em>PARCOURS&nbsp;</em></h2>
@@ -196,7 +164,7 @@
     </div>
 
     <h2>
-      Chronos&nbsp;
+      2 Chronos&nbsp;
     </h2>
     <div>
       <ul>
@@ -209,7 +177,7 @@
       </ul>
     </div>
 
-    <h2>Bonificationss&nbsp;</h2>
+    <h2>Bonifications&nbsp;</h2>
     <div>
       <p>
         Des bonifications seront octroyées à l'arrivée de chaque étape en
@@ -231,4 +199,8 @@
       </p>
     </div>
   </section>
+
+  <iframe src="./footer.html" name="footer" frameborder="0"></iframe>
 </body>
+
+</html>
